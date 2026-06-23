@@ -36,10 +36,8 @@ const AddTask = () => {
       isChecked: false,
     };
 
-    if (inputVal.trim() !== "") {
-      setTasks((prev) => [...prev, newTask]);
-      localStorage.setItem("tasks", tasks);
-    }
+    setTasks((prev) => [...prev, newTask]);
+    localStorage.setItem("tasks", tasks);
 
     setInputVal("");
 
@@ -100,7 +98,8 @@ const AddTask = () => {
         />
         <button
           type="submit"
-          className="rounded p-4 bg-blue-700 cursor-pointer"
+          className="rounded p-4 bg-blue-700 cursor-pointer disabled:bg-gray-700 disabled:cursor-not-allowed"
+          disabled={inputVal.trim().length < 2}
         >
           Add task
         </button>
