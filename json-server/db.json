@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "A shining morning",
+      "author": "Samson Muji",
+      "description": "A poetic description about dawn and fresh beginnings.",
+      "details": "The golden rays of dawn broke through the mist, painting the world in hues of amber and rose. Birds began their chorus as the first light kissed the dew-covered meadows, filling the air with a quiet symphony. There is something profoundly healing about witnessing the birth of a new day — it reminds us that no matter how dark the night, morning always returns. In that gentle transition from darkness to light, we find the courage to begin again. Every sunrise is an invitation to let go of yesterday and embrace the possibilities that lie ahead."
+    },
+    {
+      "id": 2,
+      "title": "Mind is the temple",
+      "author": "Swami Vivekananda",
+      "description": "A reflective description about mastering the mind and inner potential.",
+      "details": "The mind is the most powerful instrument we possess, yet most of us leave it untrained and undisciplined. Like a temple that must be kept clean and sacred, our thoughts require constant attention and care. When we learn to quiet the noise within, we discover a reservoir of strength, clarity, and wisdom that was always there. Meditation, self-reflection, and mindful living are the tools that help us polish this inner temple. The moment you realize your own infinite nature, all fear and suffering dissolve into the light of self-knowledge."
+    },
+    {
+      "id": 3,
+      "title": "Building Mind of a developer",
+      "author": "Taraji P Hensen",
+      "description": "A 101 guide for building mental focus for a React developer",
+      "details": "Becoming a great developer is not just about mastering syntax or memorizing frameworks — it is about building a resilient and curious mind. The best developers approach problems with patience, breaking complex challenges into smaller, manageable pieces. They embrace failure as feedback and treat every bug as a lesson in disguise. Developing a daily habit of focused, distraction-free coding sessions can dramatically improve both your skill and your confidence. Remember, the code you write is a reflection of how you think — sharpen your mind, and the code will follow."
+    }
+  ]
+}
