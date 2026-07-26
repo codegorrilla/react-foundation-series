@@ -5,7 +5,7 @@ const PostList = () => {
   const [posts, setPosts] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
 
-  const handleFetchPost = async () => {
+  const handleFetchPostList = async () => {
     try {
       const res = await fetch("http://localhost:5001/posts");
 
@@ -27,7 +27,7 @@ const PostList = () => {
   //to list posts
   useEffect(() => {
     setTimeout(() => {
-      handleFetchPost();
+      handleFetchPostList();
     }, 2000);
   }, []);
 

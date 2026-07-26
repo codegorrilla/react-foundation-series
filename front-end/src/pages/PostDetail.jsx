@@ -7,7 +7,7 @@ const PostDetail = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    const fetchPost = async () => {
+    const fetchPostDescription = async () => {
       try {
         const res = await fetch(`http://localhost:5001/posts/${id}`);
 
@@ -24,7 +24,7 @@ const PostDetail = () => {
       }
     };
 
-    fetchPost();
+    fetchPostDescription();
   }, [id]);
 
   if (isLoading) {

@@ -10,7 +10,7 @@ const Navigation = () => {
       <NavLink to="/" end className={navLinkClass}>
         Articles
       </NavLink>
-      <NavLink to="/login" className={navLinkClass}>
+      <NavLink to="/my-account" className={navLinkClass}>
         My account
       </NavLink>
       <NavLink to="/register" className={navLinkClass}>

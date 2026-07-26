@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+input,
+textarea,
+button,
+a {
+  &:focus {
+    outline: none;
+  }
+}
+
+@keyframes shrinkWidth {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+.animate-timer-bar::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background-color: #fff; /* green-400 */
+  animation: shrinkWidth 4s linear forwards;
+}
