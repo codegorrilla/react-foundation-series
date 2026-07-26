@@ -14,7 +14,7 @@ const AddArticle = () => {
   const navigate = useNavigate();
 
   const handleSubmitPost = async (e) => {
-    e.preventDefault();
+    e.preventDefault(); //prevent the browser from re-loading the page
 
     try {
       const res = await fetch("http://localhost:5001/posts", {
@@ -54,6 +54,7 @@ const AddArticle = () => {
         <input
           type="text"
           value={newPost.title}
+          name="post-title"
           placeholder="Post title"
           onChange={(e) => setNewPost({ ...newPost, title: e.target.value })}
           required
@@ -63,6 +64,7 @@ const AddArticle = () => {
         <input
           type="text"
           value={newPost.author}
+          name="post-author"
           placeholder="Author name"
           onChange={(e) => setNewPost({ ...newPost, author: e.target.value })}
           required
@@ -71,6 +73,7 @@ const AddArticle = () => {
 
         <textarea
           value={newPost.description}
+          name="post-description"
           rows={2}
           cols={10}
           placeholder="Add description"
@@ -83,6 +86,7 @@ const AddArticle = () => {
 
         <textarea
           value={newPost.details}
+          name="post-details"
           rows={2}
           cols={10}
           placeholder="Add details..."
